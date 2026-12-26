@@ -1,5 +1,7 @@
 # Project instructions
 
+Work autonomously within the requested scope. Parallelize independent investigations and verify assumptions against primary sources. Trace behavior from the real entry point to the code that owns it. Use the project’s vocabulary and keep changes local, preferably in one file. For bugs, replay the same save, seed, request, or input sequence in a regression test that fails before the fix and passes afterward. Profile before optimizing, compare identical workloads, and verify equivalent outputs. Keep documentation current and review the diff. Commit, push, and merge each small working increment into `origin/main` immediately without waiting for another prompt. Respect required checks, reviews, and branch protections. Report advisory or confirmed unrelated CI failures without delaying the merge. Resume from the merged commit and report exact commands, measured results, and remaining gaps.
+
 ## Authoritative scope
 
 Implement the game and level described in `Shadows of the Forsaken.docx`. The document is the source of truth, including its flow chart, top-down map and visual references. The owner's explicit later instructions override it. README is a traceable summary and status report, not a replacement design.
